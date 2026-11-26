@@ -1,0 +1,8 @@
+{
+  "name": "greenline-admission-portal-frontend",
+  "version": "1.0.0",
+  "description": "GreenLine Technical Educational Consultancy Frontend Portal",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
